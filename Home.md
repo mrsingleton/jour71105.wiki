@@ -1,20 +1,20 @@
 ## Welcome to the jour71105 course information site
 
-This introductory course, __Fundamentals of Multimedia Storytelling: Interactive Journalism and Data-Driven Reporting__, prepares you for two of the J School's second semester courses that take you further into the ways that newsrooms use either data science or further into the ways that newsrooms use interactive development to bolster reporting.
+This introductory course, __Fundamentals of Multimedia Storytelling: Interactive Journalism and Data-Driven Reporting__, prepares you for two of the J School's second semester courses that take you further into the ways that newsrooms either use data science to make reporting precise or use web development to make reporting dynamic.
 
 Students build data visualizations and news stories designed specifically for the web.
 
-- Lessons walk you through various newsroom data skills and the production of web content packages.
-- Readings and activities cover closely related matters of user experience (UX), user interaction (UI), and information architecture (IA).
+- Lessons walk you through various data skills and the production of web content packages.
+- Readings and activities cover user experience (UX), user interaction (UI), and information architecture (IA).
 - Assignments require students to collaborate on projects, pitches and presentations.
 
-Refer to this site for guidance throughout the semester. Check regularly for updates and helpful details. Explore the subsequent pages for relevant details and documentation.
+Refer to this site for guidance throughout the semester. Check regularly for updates and helpful information. Explore the subsequent pages for details and documentation.
 
 ---
 
 ## Official Details
 
-|Item|Detail|
+|Queston|Answer|
 |:--|:--|
 |CN|64229|
 |Catalog ID|Jour 71105|
