@@ -9,3 +9,20 @@ In this introductory course, __Fundamentals of Multimedia Storytelling: Interact
 - Assignments require students to collaborate on projects, pitches and presentations.
 
 Explore the subsequent pages for relevant details and documentation.
+
+---
+
+## Official Details
+
+|Item|Detail|
+|:--|:--|
+|CN|64229|
+|Catalog ID|Jour 71105|
+|Section|1|
+|Course|Multimedia Interactive|
+|Title|Fundamentals of Multimedia Storytelling: Interactive Journalism|
+|Instructor|Malik Singleton|
+|Day|Monday|
+|Time|5:30 - 8:20 pm|
+|Room|432|
+|Credits|3|
