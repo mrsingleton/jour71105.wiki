@@ -1,3 +1,5 @@
+<!--
+
 ## Unit 1: News Design
 _Weeks 1,2,3_
 Information is reported and it's also designed. Presentation is a key part of communication and is what helps people understand your information. It's also what makes them want to interact. This unit will teach you about UI/UX and ways to draw a reader's focus online.
@@ -33,3 +35,5 @@ Data visualization with Tableau, point maps, choropleth maps, joining datasets
 
 _Assignment 4: Mini website, chart, map, short reported story
 Points: 30%
+
+-->
