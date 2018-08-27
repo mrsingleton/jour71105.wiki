@@ -30,3 +30,6 @@ Use Google Sheets to analyze a dataset and DataWrapper to create an interactive 
 
 ## Assignment 3 - Interactive Map
 Use a location-based dataset plus DataWrapper or Carto to create an interactive map related to a news story that you report. Approx. 250 words. Due dates TK.
+
+## Assignment 4 - Final Package
+Combine elements from all assignments to create a cohesive piece, to be presented on the final day of class.
