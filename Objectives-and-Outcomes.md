@@ -4,7 +4,12 @@ Your goal in this course is to learn the purposes and possibilities of producing
 ## Outcomes
 Throughout this course you will build functioning interactive tools related to a story and subject area that you choose to cover. By doing so, you will gain tech savviness and and also work toward completing your interactive reporting package.
 
-## Specifics
+- Learn key techniques for producing data-driven journalism.
+- Build online news stories with graphics, maps, and multimedia.
+- Combine investigative methods with basic programming skills.
+
+
+## More Specifics
 Students will understand how to:
 - Develop intuitive content packages for the web
 - Report and produce stories with data and interactivity
