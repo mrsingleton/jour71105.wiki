@@ -26,4 +26,4 @@ __For exercises__
 Effort: Complete the exercise to better understand the lesson at hand
 Contribution: Participate actively in exercises that involve collaboration
 
-_Understand: No question is a "silly" question. Smart journalists get the answers they need._
+_Understand: No question is a "silly" question. Smart journalists know how to ask questions so they get the answers they need._
