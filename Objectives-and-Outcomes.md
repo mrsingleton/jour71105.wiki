@@ -1,11 +1,11 @@
 ## Objectives
-Your goal in this course is to learn the purposes and possibilities of producing content considered _interactive_. You are expected to take a proactive approach to this goal so that you gain various skills and get familiar with online reporting and interactive development and design.
+Your overall goal in this course is to learn the purposes and possibilities of producing content that is considered _interactive_. You are expected to take a proactive approach to this goal so that you gain valuable skills and become familiar with data-driven reporting, digital storytelling, and web-based journalism.
 
 ## Outcomes
-Throughout this course you will build functioning interactive tools related to a story and subject area that you choose to cover. By doing so, you will gain tech savviness and and also work toward completing your interactive reporting package.
+Throughout this course you will build functioning interactive tools related to a story and subject area that you choose to cover. By doing so, you will gain tech savviness and also work toward completing your interactive reporting package.
 
-- Learn key techniques for producing data-driven journalism.
-- Build online news stories with graphics, maps, and multimedia.
+- Learn key techniques for producing data journalism.
+- Build news stories with graphics, maps, and multimedia.
 - Combine investigative methods with basic programming skills.
 
 ## More Specifics
