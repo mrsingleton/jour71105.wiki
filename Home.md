@@ -14,7 +14,7 @@ Refer to this site for guidance throughout the semester. Check regularly for upd
 
 ## Official Details
 
-|Queston|Answer|
+|Question|Answer|
 |:--|:--|
 |CN|64229|
 |Catalog ID|Jour 71105|
