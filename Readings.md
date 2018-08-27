@@ -18,17 +18,13 @@ by David Holmes
 ---
 ## Recommended Reading
 
->[A fundamental way newspaper sites need to change](http://www.holovaty.com/writing/fundamental-change/)
+1. [A fundamental way newspaper sites need to change](http://www.holovaty.com/writing/fundamental-change/)
 >[color=#66aa44] [name=Adrian Holovaty] [time=Sep 2006]
-
->[How to be a data journalist](https://www.theguardian.com/news/datablog/2010/oct/01/data-journalism-how-to-guide)
+2. [How to be a data journalist](https://www.theguardian.com/news/datablog/2010/oct/01/data-journalism-how-to-guide)
 >[color=#66aa44] [name=Paul Bradshaw] [time=Oct 2010]
-
->[Five Ways To Create Engaging Data-Driven Stories](http://buzzsumo.com/blog/how-to-write-data-driven-stories-5-core-narratives/)
+3. [Five Ways To Create Engaging Data-Driven Stories](http://buzzsumo.com/blog/how-to-write-data-driven-stories-5-core-narratives/)
 >[color=#66aa44] [name=Steve Rayson] [time=Sep 2016]
-
->[Quick Guide to Data Journalism](https://www.datacamp.com/community/blog/data-journalism-guide-tools)
+4. [Quick Guide to Data Journalism](https://www.datacamp.com/community/blog/data-journalism-guide-tools)
 >[color=#66aa44] [name=Karlijn Willems] [time=Nov 2016]
-
->[Some misconceptions about data journalism](https://medium.com/@adam.kariv/some-misconceptions-about-data-journalism-8c911e743ef8)
+5. [Some misconceptions about data journalism](https://medium.com/@adam.kariv/some-misconceptions-about-data-journalism-8c911e743ef8)
 >[color=#66aa44] [name=Adam Kariv] [time=Oct 2016]
