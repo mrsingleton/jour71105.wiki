@@ -2,15 +2,13 @@
 
 This course prepares you for two of the J School's second semester courses that take you further into the ways that newsrooms use either data science or further into the ways that newsrooms use interactive development to bolster reporting.
 
-Refer to documentation here for guidance throughout the semester. Check regularly for updates and for helpful details.
-
 In this introductory course, __Fundamentals of Multimedia Storytelling: Interactive Journalism and Data-Driven Reporting__, students build news stories designed specifically for the web.
 
 - Lessons walk you through various newsroom data skills and the production of web content packages.
 - Readings and activities cover closely related matters of user experience (UX), user interaction (UI), and information architecture (IA).
 - Assignments require students to collaborate on projects, pitches and presentations.
 
-Explore the subsequent pages for relevant details and documentation.
+Refer to this site for guidance throughout the semester. Check regularly for updates and helpful details. Explore the subsequent pages for relevant details and documentation.
 
 ---
 
