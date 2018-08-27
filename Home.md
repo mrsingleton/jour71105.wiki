@@ -7,3 +7,5 @@ In this introductory course, __Fundamentals of Multimedia Storytelling: Interact
 - Lessons walk you through various newsroom data skills and the production of web content packages.
 - Readings and activities cover closely related matters of user experience (UX), user interaction (UI), and information architecture (IA).
 - Assignments require students to collaborate on projects, pitches and presentations.
+
+Explore the subsequent pages for relevant details and documentation.
