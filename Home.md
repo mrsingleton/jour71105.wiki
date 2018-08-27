@@ -1,4 +1,4 @@
-## Welcome to the jour71105 course information wiki
+## Welcome to the jour71105 course information site
 
 This introductory course, __Fundamentals of Multimedia Storytelling: Interactive Journalism and Data-Driven Reporting__, prepares you for two of the J School's second semester courses that take you further into the ways that newsrooms use either data science or further into the ways that newsrooms use interactive development to bolster reporting.
 
