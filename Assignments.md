@@ -1,7 +1,7 @@
 |Week|Due|Description|Weight|
 |---|---|---|---|
 |02|09/12|Pitch|-|
-|03|09/19|Mockup prototype|05%|
+|03|09/19|Infographic|05%|
 |05|10/06|Pitch|-|
 |06|10/17|Interactive chart|05%|
 |08|10/31|Pitch|-|
