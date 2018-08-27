@@ -8,7 +8,6 @@ Throughout this course you will build functioning interactive tools related to a
 - Build online news stories with graphics, maps, and multimedia.
 - Combine investigative methods with basic programming skills.
 
-
 ## More Specifics
 Students will understand how to:
 - Develop intuitive content packages for the web
@@ -22,3 +21,13 @@ Students will understand how to:
 - Construct a website using WordPress
 - Incorporate external JavaScript libraries to create basic interactions
 - Craft specific questions to ensure they get useful technical assistance
+
+Analyze data to expose
+- Patterns (predictable measures)
+- Trends (upward or downward changes)
+- Outliers (freak anomalies)
+
+Three things to know
+- What your data says and means?
+- What you want to say about your data?
+- What data your readers need to know?
