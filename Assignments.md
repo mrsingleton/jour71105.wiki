@@ -1,3 +1,5 @@
+<!--
+
 |Week|Due|Description|Weight|
 |---|---|---|---|
 |02|09/12|Pitch|-|
@@ -21,6 +23,8 @@ Package all your reporting, assets and experiments from earlier assignments into
 _A realistic status report explains where things stand right now, who you spoke to, etc._
 
 ---
+
+-->
 
 ## Assignment 1 - Static Infographic
 Use HTML and CSS to create an infographic related to a news story you are considering reporting. Due dates TK.
