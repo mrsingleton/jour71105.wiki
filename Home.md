@@ -12,7 +12,7 @@ Refer to this site for guidance throughout the semester. Check regularly for upd
 
 ---
 
-## Official Details
+## Official Info
 
 |Question|Answer|
 |:--|:--|
