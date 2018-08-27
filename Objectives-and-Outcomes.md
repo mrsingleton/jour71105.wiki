@@ -22,12 +22,12 @@ Students will understand how to:
 - Incorporate external JavaScript libraries to create basic interactions
 - Craft specific questions to ensure they get useful technical assistance
 
-Analyze data to expose
+## Analyze data to expose
 - Patterns (predictable measures)
 - Trends (upward or downward changes)
 - Outliers (freak anomalies)
 
-Three things to know
+## Three things to know
 - What your data says and means?
 - What you want to say about your data?
 - What data your readers need to know?
