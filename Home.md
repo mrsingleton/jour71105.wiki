@@ -1,1 +1,5 @@
-__Welcome to the jour71105 course information wiki. Refer to documentation here for guidance throughout the semester. Check regularly for updates and for helpful details.__
+## Welcome to the jour71105 course information wiki.
+
+Refer to documentation here for guidance throughout the semester. Check regularly for updates and for helpful details.
+
+In this introductory course, __Fundamentals of Multimedia Storytelling: Interactive Journalism and Data-Driven Reporting__, students build news stories designed specifically for the web. Lessons walk you through various newsroom data skills and the production of web content packages. Readings and activities cover closely related matters of user experience (UX), user interaction (UI), and information architecture (IA). Assignments require students to collaborate on projects, pitches and presentations.
