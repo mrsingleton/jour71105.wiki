@@ -1,0 +1,19 @@
+## Objectives
+Your goal in this course is to learn the purposes and possibilities of producing content considered _interactive_. You are expected to take a proactive approach to this goal so that you gain various skills and get familiar with online reporting and interactive development and design.
+
+## Outcomes
+Throughout this course you will build functioning interactive tools related to a story and subject area that you choose to cover. By doing so, you will gain tech savviness and and also work toward completing your interactive reporting package.
+
+## Specifics
+Students will understand how to:
+- Develop intuitive content packages for the web
+- Report and produce stories with data and interactivity
+- Produce basic maps and charts that offer insight
+- Employ math and queries to analyze data effectively
+- Use data responsibly and accurately
+- Create basic HTML web pages
+- Manipulate HTML pages using CSS
+- Use an FTP client to publish content online
+- Construct a website using WordPress
+- Incorporate external JavaScript libraries to create basic interactions
+- Craft specific questions to ensure they get useful technical assistance
