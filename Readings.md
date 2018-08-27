@@ -16,10 +16,19 @@
 by David Holmes
 
 ---
+## Recommended Reading
 
-<iframe width="100%" height="410" src="https://www.youtube.com/embed/aMfjtc5VgVY?start=87" frameborder="0" allowfullscreen></iframe>
+>[A fundamental way newspaper sites need to change](http://www.holovaty.com/writing/fundamental-change/)
+>[color=#66aa44] [name=Adrian Holovaty] [time=Sep 2006]
 
----
+>[How to be a data journalist](https://www.theguardian.com/news/datablog/2010/oct/01/data-journalism-how-to-guide)
+>[color=#66aa44] [name=Paul Bradshaw] [time=Oct 2010]
 
->"I don't think that *every* journalist will need programming skills but I think that journalists will have to have an appreciation for it and they'll have to know what is possible."
->[color=#6699cc] [name=Adrian Holovaty] [time=Sep 2009]
+>[Five Ways To Create Engaging Data-Driven Stories](http://buzzsumo.com/blog/how-to-write-data-driven-stories-5-core-narratives/)
+>[color=#66aa44] [name=Steve Rayson] [time=Sep 2016]
+
+>[Quick Guide to Data Journalism](https://www.datacamp.com/community/blog/data-journalism-guide-tools)
+>[color=#66aa44] [name=Karlijn Willems] [time=Nov 2016]
+
+>[Some misconceptions about data journalism](https://medium.com/@adam.kariv/some-misconceptions-about-data-journalism-8c911e743ef8)
+>[color=#66aa44] [name=Adam Kariv] [time=Oct 2016]
