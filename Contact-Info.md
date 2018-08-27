@@ -2,7 +2,7 @@
 My J School email address is <a href="mailto:malik.singleton@journalism.cuny.edu">malik.singleton _at_ journalism.cuny.edu</a>
 
 ## Gmail
-The address I check most frequently is my personal gmail, which is <a href="mailto:mrsingleton@gmail.com">mrsingleton _at_ gmail.com</a>. This is also the address you'll need to use to connect with me on Dropbox, Github, Hangouts, Google Drive, LinkedIn, Facebook etc.
+The address I check most frequently is my personal Gmail, which is <a href="mailto:mrsingleton@gmail.com">mrsingleton _at_ gmail.com</a>. This is also the address you'll need to use to connect with me on Dropbox, Github, Hangouts, Google Drive, LinkedIn, Facebook etc.
 
 ## Slack
 This class will make heavy use of a private Slack channel. It is named Interactive Fall 18. To join it, [use this invite link](https://join.slack.com/t/jour71105/shared_invite/enQtNDI0OTY1ODE2OTM0LWFkYzQ3ZjI3NWMwOGVhZjc1OTFiYmVkNjY0OTEwNjY0MmEwMTA1YzQ5ZDdlZDM0NWIzMDJmOGNjNWE5MTRiOGU)
