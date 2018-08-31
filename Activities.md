@@ -1,6 +1,16 @@
-## Work in pairs
-Discuss: What do you think about the following examples?
+# Week 2
 
+## Big Story
+- Decide on an important story in the news today?
+- Imagine how you might cover that story in interactive format.
+- Identify features you'd want and the tech skills you think it would require.
+
+---
+
+# Week 1
+
+## A. Explore various professional examples
+Work in pairs and discuss what you think about the following examples from major outlets?
 - [Life Without Power](https://www.washingtonpost.com/graphics/2017/national/puerto-rico-life-without-power/?utm_term=.807a4d4ff50a)
 - [Where Killings Go Unsolved](https://www.washingtonpost.com/graphics/2018/investigations/where-murders-go-unsolved/?utm_term=.a711ff04aaf7)
 - [Explore InSight, NASA's Latest Mission to Mars](https://www.nytimes.com/interactive/2018/05/01/science/mars-nasa-insight-ar-3d-ul.html)
@@ -12,9 +22,8 @@ Discuss: What do you think about the following examples?
 - [The Voting Habits of Americans Like You](https://www.nytimes.com/interactive/2016/06/10/upshot/voting-habits.html)
 - [How Y'all, Youse and You Guys Talk](https://www.nytimes.com/interactive/2014/upshot/dialect-quiz-map.html)
 
----
 
-## Job Descriptions
+### B. Examine _data journalism_ job descriptions
 Google has a job listing service that you can get to by using "...jobs" with any search phrase, i.e. "data journalism jobs". Do a few searches for phrases such as:
 - data journalist jobs
 - digital storytelling jobs
@@ -22,10 +31,3 @@ Google has a job listing service that you can get to by using "...jobs" with any
 - _think of similar ones_
 
 Read over the requirements and make note of common skills that stand out to you. Run similar searches via Indeed, LinkedIn and elsewhere. Be prepared to discuss.
-
----
-
-## Big Story
-- Decide on an important story in the news today?
-- Imagine how you might cover that story in interactive format.
-- Identify features you'd want and the tech skills you think it would require.
