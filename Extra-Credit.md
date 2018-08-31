@@ -5,5 +5,5 @@ _Worth 1%_
 ---
 
 ## Assist
-If you help your classmate solve an issue, fix something broken, or learn something new, they can recommend you for an extra credit "assist" (think basketball stats). Ask the person you assisted to [submit this quick form](#) with details about how you got them from _ugh, it's not working_ to _YAY IT'S WORKING_.  
+Earn credit if/when you help your classmate solve an issue, fix something broken, or learn something new. Encourage them to recommend you for an extra credit "assist" (like the basketball stat). Ask the person you assisted to [submit this quick form](#) with details about how you got them from _ugh, it's not working_ to _YAY IT'S WORKING_.  
 _Worth 1%_
