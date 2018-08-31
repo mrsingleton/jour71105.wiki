@@ -6,9 +6,10 @@ __Worth 1%__
 
 |Name|Date|
 |:--|:--|
+|Hiram|Wed Sep 5|
+|Monroe|Wed Sep 5|
 |Adwait|Mon Sep 17|
 |Ahaqir|Mon Sep 17|
-|Monroe|Wed Sep 5|
 |Barbara|Mon Sep 24|
 |Benjamin|Mon Oct 1|
 |Brenda|Mon Oct 15|
@@ -16,7 +17,6 @@ __Worth 1%__
 |Emily|Mon Oct 29|
 |Eunice|Mon Nov 5|
 |Henna|Mon Nov 12|
-|Hiram|Wed Sep 5|
 |James|Mon Nov 19|
 |Natalia|Mon Nov 26|
 |Noah|Mon Dec 3|
