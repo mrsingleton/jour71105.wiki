@@ -23,7 +23,7 @@ Work in pairs and discuss what you think about the following examples from major
 - [How Y'all, Youse and You Guys Talk](https://www.nytimes.com/interactive/2014/upshot/dialect-quiz-map.html)
 
 
-### B. Examine _data journalism_ job descriptions
+## B. Examine _data journalism_ job descriptions
 Google has a job listing service that you can get to by using "...jobs" with any search phrase, i.e. "data journalism jobs". Do a few searches for phrases such as:
 - data journalist jobs
 - digital storytelling jobs
