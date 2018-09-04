@@ -36,5 +36,5 @@
 - Exercise 1: Locate, open and set preferences for TextEdit
 - Exercise 2: Use the `<html>`, `<body>`, `<h1>`, `<img>`, `<p>` tags to code a basic HTML page.
 - Assignment 1: Read Adrian Holovaty's blog post about structured information.
-- Assignment 2: Watch the video "What is the Internet and where does it live?" at [https://youtu.be/iexfOPCBtbw](https://youtu.be/iexfOPCBtbw)
+- Assignment 2: Watch the video "What is the Internet and where does it live?" at [youtu.be/iexfOPCBtbw](https://youtu.be/iexfOPCBtbw)
 - Challenge: What three HTML features can you teach yourself on your own?
