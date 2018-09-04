@@ -1,3 +1,21 @@
+<!--
+
+## Week 3
+- Roster check
+- Presentations
+- Examine a full semantic template
+- Exercise: use CSS to change elements of your HTML
+- Demo example infographic
+- Demo the noun project
+- Introduce PNGs and SVGs
+- Demo inline floats
+- Activity: pair up, one person describes the web page they want, the other person codes it!!!
+- Assignment: begin building your infographic template
+
+---
+
+-->
+
 ## Week 2
 - Roster check
 - Presentations
