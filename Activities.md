@@ -1,9 +1,18 @@
 # Week 2
 
+## Show Your Work
+- Pair up and demo your HTML pages to each other.
+- What tags would you expect to see?
+- Now check each other's code using your web browser's View Source feature.
+
+<!--
+
 ## Big Story
 - Decide on an important story in the news today?
 - Imagine how you might cover that story in interactive format.
 - Identify features you'd want and the tech skills you think it would require.
+
+-->
 
 ---
 
