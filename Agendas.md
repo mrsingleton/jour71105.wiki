@@ -39,7 +39,8 @@
 - Challenge 2: What is a best practice and the most scalable way to associate CSS with HTML?
 - Demo basic CSS
 - Assignment 1: Walk through "Web design in 4 minutes" (the site that gradually adds styling to a page) [jgthms.com/web-design-in-4-minutes](https://jgthms.com/web-design-in-4-minutes/)
-- Assignment 2: ...
+- Assignment 2: tk
+
 [//]: # (- Activity 2: Rearrange these alphabetically listed tags into proper order to make an article)
 
 ---
