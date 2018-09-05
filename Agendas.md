@@ -16,6 +16,8 @@
 
 -->
 
+[//]: # (This syntax works like a comment)
+
 ## Week 2
 - Roster check
 - Presentations
