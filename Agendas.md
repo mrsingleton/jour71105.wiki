@@ -14,20 +14,19 @@
 
 ---
 
+- Explain a computer's files and folders and relate those locations of the web's
+- Compare Github folder and file structure to their own computer's file system
+- How to locate folders and files via the Finder
+- Introduce the browser inspector and how to locate media files
+
 -->
 
 ## Week 2
 - Roster check
 - Presentations
 - Activity 1: Pair up and demo your html pages to each other. What code would you expect to see? Now check out each other's code in your web browser's View Source feature.
-- Brief demos by a few brave souls
 - Look at a pro site's source code
-- Break
 - Cover URLs as file locators
-- Explain a computer's files and folders and relate those locations of the web's
-- Compare Github folder and file structure to their own computer's file system
-- How to locate folders and files via the Finder
-- Introduce the browser inspector and how to locate media files
 - Break
 - Demo HTML syntax in TextEdit
 - Download Sublime Text
@@ -40,7 +39,7 @@
 - Challenge 2: What is a best practice and the most scalable way to associate CSS with HTML?
 - Demo basic CSS
 - Assignment 1: Walk through "Web design in 4 minutes" (the site that gradually adds styling to a page) [jgthms.com/web-design-in-4-minutes](https://jgthms.com/web-design-in-4-minutes/)
-
+- Assignment 2: ...
 [//]: # (- Activity 2: Rearrange these alphabetically listed tags into proper order to make an article)
 
 ---
