@@ -33,7 +33,6 @@
 - Download Sublime Text
 - Demo syntax highlighting in Sublime Text
 - Demo w3schools "Try Yourself" feature
-[//]: # (- Activity 2: Rearrange these alphabetically listed tags into proper order to make an article)
 - Challenge 1: How do you embed shareable media and social media? How to include third party features into your HTML page, i.e. a Tweet, an Instagram post, a YouTube video, a SoundCloud player, or a Google Map?
 - Delve deeper into HTML commenting, tag syntax, tag attributes, anchor tags `<a>`
 - `<head>`, `<link>`, `<meta>`, and `viewport=""`
@@ -41,6 +40,8 @@
 - Challenge 2: What is a best practice and the most scalable way to associate CSS with HTML?
 - Demo basic CSS
 - Assignment 1: Walk through "Web design in 4 minutes" (the site that gradually adds styling to a page) [jgthms.com/web-design-in-4-minutes](https://jgthms.com/web-design-in-4-minutes/)
+
+[//]: # (- Activity 2: Rearrange these alphabetically listed tags into proper order to make an article)
 
 ---
 
