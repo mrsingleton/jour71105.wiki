@@ -13,7 +13,7 @@ How would you rearrange these _semantic_ HTML tags to make a well-structured art
 
 ### Hints
 - Some are required and some are optional.
-- Some can be used once while some can be used repeatedly.
+- Some can be used once while others can be used repeatedly.
 
 ---
 
