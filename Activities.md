@@ -1,7 +1,7 @@
 # Week 3
 
 ## Refrigerator Magnets
-Rearrange these _semantic_ HTML tags into a proper order to make an article page:
+How would you rearrange these _semantic_ HTML tags to make a well-structured article page?
 
 |...|...|...|...|
 |:--:|:--:|:--:|:--:|
