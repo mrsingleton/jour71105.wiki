@@ -1,7 +1,7 @@
 # Week 3
 
-## Refridgerator Magnets
-Rearrange these semantic HTML tags into proper order to make an article page:
+## Refrigerator Magnets
+Rearrange these _semantic_ HTML tags into a proper order to make an article page:
 
 |...|...|...|...|
 |:--:|:--:|:--:|:--:|
