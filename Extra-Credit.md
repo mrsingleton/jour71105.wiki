@@ -6,7 +6,7 @@ __Worth 1%__
 
 |Name|Date|URL|
 |:--|:--|:--|
-|Monroe|Wed Sep 5|A. [How to win a trade war](https://www.washingtonpost.com/video/business/segments/how-to-win-a-trade-war/2018/07/24/849a2a4c-8f5a-11e8-ae59-01880eac5f1d_video.html?utm_term=.c833f84155d9), B. [Most campaign contributions come from outside candidates' districts](https://www.axios.com/house-campaign-contributions-outside-money-f776be9e-f74b-4834-8ff4-ae30df1f7c61.html)|
+|Monroe|Wed Sep 5|A. [How to win a trade war](https://www.washingtonpost.com/video/business/segments/how-to-win-a-trade-war/2018/07/24/849a2a4c-8f5a-11e8-ae59-01880eac5f1d_video.html?utm_term=.c833f84155d9) B. [Most campaign contributions come from outside candidates' districts](https://www.axios.com/house-campaign-contributions-outside-money-f776be9e-f74b-4834-8ff4-ae30df1f7c61.html)|
 |Hiram|Wed Sep 5|[Did the Turkish President's Security Detail Attack Protesters in Washington? What the Video Shows](https://www.nytimes.com/interactive/2017/05/26/us/turkey-protesters-attack-video-analysis.html)|
 |Adwait|Mon Sep 17||
 |Ahaqir|Mon Sep 17||
