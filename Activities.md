@@ -6,9 +6,10 @@ How would you rearrange these _semantic_ HTML tags to make a well-structured art
 |...|...|...|...|
 |:--:|:--:|:--:|:--:|
 |`<article>`|`<aside>`|`<body>`|`<div>`|
-|`<footer>`|`<h1>`|`<h2>`|`<head>`|
-|`<header>`|`<html>`|`<link>`|`<main>`|
-|`<meta>`|`<p>`|`<section>`|`<title>`|
+|`<figure>`|`<footer>`|`<h1>`|`<h2>`|
+|`<head>`|`<header>`|`<html>`|`<iframe>`|
+|`<img>`|`<link>`|`<main>`|`<meta>`|
+|`<p>`|`<section>`|`<table>`|`<title>`|
 
 ---
 
