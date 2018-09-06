@@ -3,15 +3,13 @@
 ## Refridgerator Magnets
 Rearrange these semantic HTML tags into proper order to make an article page:
 
-|tags|tags|
-|:--:|:--:|
-|`<article>`|`<body>`|
-|`<footer>`|`<h1>`|
-|`<h2>`|`<head>`|
-|`<header>`|`<html>`|
-|`<link>`|`<main>`|
-|`<meta>`|`<p>`|
-|`<section>`|`<title>`|
+|...|...|...|
+|:--:|:--:|:--:|
+|`<article>`|`<aside>`|`<body>`|
+|`<footer>`|`<h1>`|`<h2>`|
+|`<head>`|`<header>`|`<html>`|
+|`<link>`|`<main>`|`<meta>`|
+|`<p>`|`<section>`|`<title>`|
 
 ---
 
