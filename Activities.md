@@ -1,6 +1,6 @@
 # Week 3
 
-## Refrigerator Magnets
+## A. Refrigerator Magnets
 How would you rearrange these _semantic_ HTML tags to make a well-structured article page?
 
 |...|...|...|...|
@@ -15,7 +15,7 @@ How would you rearrange these _semantic_ HTML tags to make a well-structured art
 - Some are required and some are optional.
 - Some can be used once while others can be used repeatedly.
 
-## Edit Team and Design Team
+## B. Edit Team and Design Team
 Pair up and role play. One person is the head of the editorial team and the other person is the head of the design/development team. The editorial person explains their vision for the content template. The design person codes it up, based on that vision.
 
 ---
