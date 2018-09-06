@@ -11,6 +11,10 @@ How would you rearrange these _semantic_ HTML tags to make a well-structured art
 |`<img>`|`<link>`|`<main>`|`<meta>`|
 |`<p>`|`<section>`|`<table>`|`<title>`|
 
+### Hints
+- Some are required and some are optional.
+- Some can be used once while some can be used repeatedly.
+
 ---
 
 # Week 2
