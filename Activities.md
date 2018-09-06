@@ -1,24 +1,17 @@
 # Week 3
 
 ## Refridgerator Magnets
-Rearrange these alphabetically listed semantic HTML tags into proper order to make an article page:
+Rearrange these semantic HTML tags into proper order to make an article page:
 
-|tag|
-|:--:|
-|`<article>`|
-|`<body>`|
-|`<footer>`|
-|`<h1>`|
-|`<h2>`|
-|`<head>`|
-|`<header>`|
-|`<html>`|
-|`<link>`|
-|`<main>`|
-|`<meta>`|
-|`<p>`|
-|`<section>`|
-|`<title>`|
+|tags|tags|
+|:--:|:--:|
+|`<article>`|`<body>`|
+|`<footer>`|`<h1>`|
+|`<h2>`|`<head>`|
+|`<header>`|`<html>`|
+|`<link>`|`<main>`|
+|`<meta>`|`<p>`|
+|`<section>`|`<title>`|
 
 ---
 
