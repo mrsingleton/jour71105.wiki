@@ -4,24 +4,24 @@ __Worth 1%__
 
 ### Schedule
 
-|Name|Date|
-|:--|:--|
-|Hiram|Wed Sep 5|
-|Monroe|Wed Sep 5|
-|Adwait|Mon Sep 17|
-|Ahaqir|Mon Sep 17|
-|Barbara|Mon Sep 24|
-|Benjamin|Mon Oct 1|
-|Brenda|Mon Oct 15|
-|Diana|Mon Oct 22|
-|Emily|Mon Oct 29|
-|Eunice|Mon Nov 5|
-|Henna|Mon Nov 12|
-|James|Mon Nov 19|
-|Jeff|Mon Nov 19|
-|Natalia|Mon Nov 26|
-|Noah|Mon Dec 3|
-|Virginia|Mon Dec 17|
+|Name|Date|URL|
+|:--|:--|:--|
+|Monroe|Wed Sep 5|[How to win a trade war](https://www.washingtonpost.com/video/business/segments/how-to-win-a-trade-war/2018/07/24/849a2a4c-8f5a-11e8-ae59-01880eac5f1d_video.html?utm_term=.c833f84155d9), [Most campaign contributions come from outside candidates' districts](https://www.axios.com/house-campaign-contributions-outside-money-f776be9e-f74b-4834-8ff4-ae30df1f7c61.html)|
+|Hiram|Wed Sep 5|[Did the Turkish President's Security Detail Attack Protesters in Washington? What the Video Shows](https://www.nytimes.com/interactive/2017/05/26/us/turkey-protesters-attack-video-analysis.html)|
+|Adwait|Mon Sep 17||
+|Ahaqir|Mon Sep 17||
+|Barbara|Mon Sep 24||
+|Benjamin|Mon Oct 1||
+|Brenda|Mon Oct 15||
+|Diana|Mon Oct 22||
+|Emily|Mon Oct 29||
+|Eunice|Mon Nov 5||
+|Henna|Mon Nov 12||
+|James|Mon Nov 19||
+|Jeff|Mon Nov 19||
+|Natalia|Mon Nov 26||
+|Noah|Mon Dec 3||
+|Virginia|Mon Dec 17||
 
 ---
 
