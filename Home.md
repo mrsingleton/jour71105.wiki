@@ -8,7 +8,7 @@ Students build data visualizations and news stories designed specifically for th
 - Readings and activities cover user experience (UX), user interaction (UI), and information architecture (IA).
 - Assignments require students to collaborate on projects, pitches and presentations.
 
-Refer to this site for guidance throughout the semester. Check regularly for updates and helpful information. Explore the subsequent pages for details and documentation.
+Refer to this site for guidance throughout the semester. Check regularly for updates and helpful information. Explore the subsequent pages for details and documentation. Also view the [course site version](https://mrsingleton.github.io/jour71105/).
 
 ---
 
