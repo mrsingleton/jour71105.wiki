@@ -7,6 +7,6 @@ All sessions are Tuesdays from 5:30 to 7:30 pm on the following dates:
 |Month|Date A|Date B|
 |:--:|:--:|:--:|
 |Sep|11th|25th|
-|Oct|16th|30st|
+|Oct|16th|30th|
 |Nov|13th|27th|
 |Dec|4th|11th|
