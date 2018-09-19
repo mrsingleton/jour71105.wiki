@@ -1,3 +1,7 @@
+__This course requires you to upload work you produce to Github.com, a social network for programmers.__
+
+All work uploaded to Github is viewable by the public, however, you can get private account status, which is available for free to students and educators. To take advantage of this, [apply to get student status](https://education.github.com/discount_requests/new) associated with your Github account.
+
 ## CUNY's FERPA Statement
 
 >Educational records are kept by University offices to facilitate the educational development of students. Faculty and staff members may also keep informal records relating to their functional responsibilities with individual students. 
