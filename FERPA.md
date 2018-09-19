@@ -1,8 +1,9 @@
 __This course requires you to upload work you produce to Github.com, a social network for programmers.__
 
-All work uploaded to Github is viewable by the public, however, you can get private account status, which is available for free to students and educators. To take advantage of this, [apply to get student status](https://education.github.com/discount_requests/new) associated with your Github account.
+All work uploaded to Github is viewable by the public, however, as a student, you are protected under the Family Educational Rights And Privacy Act (FERPA) and you have the right to keep your work private. Accordingly, Github will grant you private account status. This is available for free to students and educators, so to take advantage, [apply to get student status](https://education.github.com/discount_requests/new) tied to your Github account.
 
 ## CUNY's FERPA Statement
+All institutions affiliated with the City University of New York abide by the same same FERPA policy. Read CUNY's FERPA statement below:
 
 >Educational records are kept by University offices to facilitate the educational development of students. Faculty and staff members may also keep informal records relating to their functional responsibilities with individual students. 
 
