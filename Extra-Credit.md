@@ -10,8 +10,8 @@ __Worth 1%__
 |Hiram|Wed Sep 5|[Did the Turkish President's Security Detail Attack Protesters in Washington? What the Video Shows](https://www.nytimes.com/interactive/2017/05/26/us/turkey-protesters-attack-video-analysis.html)|
 |Adwait|Mon Sep 17|[The Largest Vocabulary in Hip Hop](https://pudding.cool/2017/02/vocabulary/)|
 |Ahaqir|Mon Sep 17|[What #eclipse2017 looked like across the country](https://www.washingtonpost.com/graphics/2017/national/health-science/eclipse-2017-instagram/)|
-|Barbara|Mon Sep 24||
-|Benjamin|Mon Oct 1||
+|Barbara|Mon Sep 24|[How Well Do You Know the World?](https://www.nytimes.com/interactive/2018/07/24/travel/places-to-go-quiz.html)|
+|Benjamin|Mon Oct 1|[Roads Kill](http://roadskillmap.com/)|
 |Brenda|Mon Oct 15||
 |Diana|Mon Oct 22||
 |Emily|Mon Oct 29||
