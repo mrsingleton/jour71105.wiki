@@ -12,4 +12,6 @@
 
 [Github Preview Tool](https://htmlpreview.github.io/)
 
+[Google Sheets Functions List](https://support.google.com/docs/table/25273?hl=en&ref_topic=3105600&authuser=0)
+
 [ExcelJet](https://exceljet.net/)
