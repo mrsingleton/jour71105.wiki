@@ -26,5 +26,5 @@ __Worth 1%__
 ---
 
 ## Assist
-Earn credit if/when you help your classmate solve an issue, fix something broken, or learn something new. Encourage them to recommend you for an extra credit "assist" (like the basketball stat). Ask the person you assisted to [submit this quick form](#) with details about how you got them from _ugh, it's not working_ to _YAY IT'S WORKING_.  
+Earn credit if/when you help your classmate solve an issue, fix something broken, or learn something new. Encourage them to recommend you for an extra credit "assist" (like the basketball stat). Ask the person you assisted to [submit this quick form](https://www.cognitoforms.com/Na1386/ExtraCreditAssist) with details about how you got them from _ugh, it's not working_ to _YAY IT'S WORKING_.  
 __Worth 1%__
