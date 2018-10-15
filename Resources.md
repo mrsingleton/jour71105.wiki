@@ -17,3 +17,5 @@
 [ExcelJet](https://exceljet.net/)
 
 [The Percentage Calculator](https://percentagecalculator.net/)
+
+[Datawrapper](https://datawrapper.de/)
