@@ -18,4 +18,4 @@
 
 [The Percentage Calculator](https://percentagecalculator.net/)
 
-[Datawrapper](https://datawrapper.de/)
+[Datawrapper](https://www.datawrapper.de/)
