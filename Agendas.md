@@ -1,4 +1,36 @@
-<!--
+## Week 6
+- Basic statistics and data analysis
+- What’s the story in this data?
+
+## Week 5
+- Roster check
+- Columbus Day reminder (no class 10/8)
+- Presentation by Benjamin Powers
+- Next presentation reminder for Brenda
+- Assignment recap, postmortem:
+- What was most challenging?
+- What still requires clarification?
+- HTML/CSS template for the final project
+- How to do basic tasks on your computer
+- Review data sources
+- Preview dataviz via Datawrapper
+- Intro spreadsheets
+- spreadsheet behavior and capabilities
+- Spreadsheet interface
+- Activity: open an xls in Excel, an xls in Sheets, import a csv in sheets
+
+## Week 4
+Understand
+- Floats
+- How best to use icons
+- Linking to a separate css file and why
+- Viewport
+- Text and font styling
+- iframe embedding
+- Using GitHub and preview
+- Only use code you understand and can explain
+- Activity: Pair and compare projects so far
+- Let's answer common FAQs
 
 ## Week 3
 - Roster check
@@ -9,17 +41,21 @@
 - Demo the noun project
 - Introduce PNGs and SVGs
 - Demo inline floats
-- Activity: pair up, one person describes the web page they want, the other person codes it!!!
 - Assignment: begin building your infographic template
-
----
-
+- How to use your computer’s Finder (or Explorer)
+- Common file extensions and how to update your settings to always see them
+- Best practices for naming files and folders (i.e. all lowercases with no spaces)
+- Absolute vs Relative file paths
+- How to zip a folder and its files
+- How to use Preview or basic image editing apps to resize and crop images
+- Why customize meta data and comments in html docs?
+- How to use GitHub (i.e. always initialize with a readme file to avoid odd behavior)
+- How to use Slack
+- How to (and why you should) write DRY code
+- Despite having my template, handcode your own document so that you understand your code. Only include the things you get. I shouldn't see my keywords in your metadata.
 - Explain a computer's files and folders and relate those locations of the web's
 - Compare Github folder and file structure to their own computer's file system
-- How to locate folders and files via the Finder
 - Introduce the browser inspector and how to locate media files
-
--->
 
 ## Week 2
 - Roster check
