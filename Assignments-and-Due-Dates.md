@@ -32,11 +32,11 @@ __Due Fri Sep 28__ / [Read more...](https://github.com/mrsingleton/jour71105/blo
 
 ## Assignment 2 - Interactive Chart
 Use Google Sheets to analyze a dataset and DataWrapper to create an interactive chart related to a news story that you report. Approx. 150 words.  
-__Due Fri Nov 2__
+__Due Fri Nov 9__
 
 ## Assignment 3 - Interactive Map
 Use a location-based dataset plus DataWrapper or Carto to create an interactive map related to a news story that you report. Approx. 250 words.  
-__Due Wed Nov 21__
+__Due Fri Dec 7__
 
 ## Assignment 4 - Final Package
 Combine all elements of your reporting you edited and the interactive assets you iterated on from earlier assignments into one cohesive and comprehensive work of journalism, ready to be presented on the final day of class.  
