@@ -21,4 +21,4 @@ Run through the following checklist to properly turn in your web-based projects:
 The URL you provide me should follow this format:  
 __[https://htmlpreview.github.io/?https://github.com/username/reponame/blob/master/index.html](#)__
 
-(NOTE: replace "username" and "reponame" with your own info)
+(NOTE: replace [username](#)" and [reponame](#) with your own info)
