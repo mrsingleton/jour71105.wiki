@@ -1,4 +1,4 @@
-# Workflow required to "turn in" each assignment
+# Workflow required to deliver each assignment
 Run through the following checklist to properly turn in your web-based projects:
 
 0. Begin this process well ahead of the 8:30 pm deadline time because it will take some time to complete all 15 steps
