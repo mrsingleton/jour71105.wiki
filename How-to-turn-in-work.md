@@ -1,9 +1,9 @@
 # Workflow required to deliver each assignment
 Run through the following checklist to properly turn in your web-based projects:
 
-0. Begin this process well ahead of the 8:30 pm deadline time because it will take some time to complete all 15 steps
+0. Begin this process well ahead of the 8:30 pm deadline time because it will take at least 10 minutes to complete all 15 steps
 1. Open Slack and navigate to your DM conversation with me
-2. Produce your content as a web page project that uses a combination of files and folders, including `.html` and `.css`, plus `.jpg` and/or `.png`, as well as folders for your style file(s) and image file(s)
+2. Group your web page project into a folder that includes `.html` and `.css` files, plus `.jpg` and/or `.png` files. Put your items into subfolders for good organization.
 3. Name your project's main content file `index.html`
 4. Remember to include a headline, subhead, byline, dateline, photo, caption, credit, and copyright (also add proper info in the file's head section, including `<title>`, plus `<meta>` `name=` attributes for `"description"`, `"keywords"`, and `"author")`
 5. Upload all your project files and folders to Github as a _repository_
