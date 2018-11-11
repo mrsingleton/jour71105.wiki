@@ -2,7 +2,7 @@
 Run through the following checklist to properly turn in your web-based projects:
 
 0. Begin this process well ahead of the 8:30 pm deadline because it will take at least 10 minutes to complete all 15 steps
-1. Open __SLACK__ and navigate to your __DM__ conversation with me (you'll need this at the end)
+1. Open __SLACK__ and navigate to your __DM__ conversation with me (you'll need this at the end, or perhaps during the process if you have a question)
 2. Use __FINDER__ to group your web page project into a folder that includes `.html` and `.css` files, plus `.jpg` and/or `.png` files. Put your items into subfolders for good organization.
 3. Name your project's main content file __`index.html`__
 4. Remember to include a headline, subhead, byline, dateline, photo, caption, credit, and copyright (also add proper info in the file's head section, including `<title>`, plus `<meta>` `name=` attributes for `"description"`, `"keywords"`, and `"author")`
