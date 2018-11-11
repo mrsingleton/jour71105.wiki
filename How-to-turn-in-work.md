@@ -6,9 +6,9 @@ Run through the following checklist to properly turn in your web-based projects:
 2. Use __FINDER__ to group your web page project into a folder that includes `.html` and `.css` files, plus `.jpg` and/or `.png` files. Put your items into subfolders for good organization.
 3. Name your project's main content file __`index.html`__
 4. Remember to include a headline, subhead, byline, dateline, photo, caption, credit, and copyright (also add proper info in the file's head section, including `<title>`, plus `<meta>` `name=` attributes for `"description"`, `"keywords"`, and `"author")`
-5. Open a __WEB BROWSER__, log in to your __GITHUB__ account and upload all your project files and folders as a new __REPOSITORY__
-6. Name your project's Github repository after the assignment type or the story title
-7. Open a new browser tab and visit Github's __[HTML PREVIEW](https://htmlpreview.github.io/)__ tool
+5. Open a __WEB BROWSER__, log in to your __GITHUB__ account, create a new __REPOSITORY__ named after the assignment type or the story title (NOTE: check the box to initiate repo with a __README__ doc)
+6. Upload all your project files and folders to this repository
+7. Open a new browser __TAB__ and visit Github's __[HTML PREVIEW](https://htmlpreview.github.io/)__ tool
 8. Return to the browser tab of your Github repository
 9. Navigate to the repository's `index.html` file
 10. Copy the __URL__ from the browser's site address field
