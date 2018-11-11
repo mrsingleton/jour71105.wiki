@@ -18,5 +18,5 @@ Run through the following checklist to properly turn in your web-based projects:
 14. Now copy this web page's full URL from the browser's site address field
 15. Return to Slack and paste this URL into our DM conversation to send it to me
 
-The URL you provide me should follow this format:  
+The URL you provide me should follow this format (replace your Github user name and repo name):  
 __[https://htmlpreview.github.io/?https://github.com/username/reponame/blob/master/index.html](#)__
