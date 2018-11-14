@@ -1,3 +1,5 @@
+To ensure that assessment is objective and transparent, all student work is evaluated by criteria specific to each assignment.
+
 ### Assignment 1
 Requires students to produce an infographic as a web page that includes style rules, icon images, and properly organized code. Assessment measures how well the students handled the following:
 
