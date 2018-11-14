@@ -29,7 +29,3 @@ Requires students to merge numeric data with location data to produce a map, plu
 |Design|0|1|2|3|
 |Story|0|1|2|3|
 |Package|0|1|2|3|
-
-|Point scale|Max points|
-|:--:|:--:|
-|0 to 3|15|
