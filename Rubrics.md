@@ -20,12 +20,11 @@ Requires students to crunch numbers and represent their analysis in a chart, plu
 - Data acquisition
 - Independent analysis
 - Story angle
-- Story reporting
 - Web page
 
 |Point scale|Max points|
 |:--:|:--:|
-|0 to 5|25|
+|0 to 5|20|
 
 ### Assignment 3
 Requires students to merge numeric data with location data to produce a map, plus report a brief story and produce a web page. Assessment measures how well students handled the following criteria:
@@ -37,4 +36,4 @@ Requires students to merge numeric data with location data to produce a map, plu
 
 |Point scale|Max points|
 |:--:|:--:|
-|0 to 5|25|
+|0 to 3|15|
