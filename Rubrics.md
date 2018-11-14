@@ -1,5 +1,5 @@
 ### Assignment 1
-Requires students to produce an infographic as a web page that includes style rules, icon images, and properly organized code. Assessment measures how well the students handled the following criteria:
+Requires students to produce an infographic as a web page that includes style rules, icon images, and properly organized code. Assessment measures how well the students handled the following:
 
 |Criteria|Did not submit|Sub par effort|Good demonstration|
 |:--|:--:|:--:|:--:|
@@ -10,7 +10,7 @@ Requires students to produce an infographic as a web page that includes style ru
 |Comment clarity|0|1|2|
 
 ### Assignment 2
-Requires students to crunch numbers and represent their analysis in a chart, plus report a brief story and produce a web page. Assessment measures how well students handled the following criteria:
+Requires students to crunch numbers and represent their analysis in a chart, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
 |Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|Best example|
 |:--|:--:|:--:|:--:|:--:|:--:|
@@ -20,7 +20,7 @@ Requires students to crunch numbers and represent their analysis in a chart, plu
 |Web page|0|1|2|3|4|5|
 
 ### Assignment 3
-Requires students to merge numeric data with location data to produce a map, plus report a brief story and produce a web page. Assessment measures how well students handled the following criteria:
+Requires students to merge numeric data with location data to produce a map, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
 |Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|
 |:--|:--:|:--:|:--:|:--:|
