@@ -1,9 +1,11 @@
 To ensure that assessment is objective and transparent, all student work is evaluated by these criteria, specific to each assignment.
 
+NOTE: Assignments delivered late get deducted 2 points.
+
 ### Assignment 1
 Requires students to produce an infographic as a web page that includes style rules, icon images, and properly organized code. Assessment measures how well the students handled the following:
 
-|Criteria|Did not submit|Sub par effort or late|Good demonstration|
+|Criteria|Did not submit|Sub par effort|Good demonstration|
 |:--|:--:|:--:|:--:|
 |Folder structure|0|1|2|
 |Path references|0|1|2|
@@ -11,23 +13,29 @@ Requires students to produce an infographic as a web page that includes style ru
 |Style distinctions|0|1|2|
 |Comment clarity|0|1|2|
 
+_10 points possible_
+
 ### Assignment 2
 Requires students to crunch numbers and represent their analysis in a chart, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
-|Criteria|Did not submit|Sub par effort or late|Good demonstration|Strong command|Great example|
+|Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|Great example|
 |:--|:--:|:--:|:--:|:--:|:--:|
 |Data acquisition|0|1|2|3|4|5|
 |Independent analysis|0|1|2|3|4|5|
 |Story angle|0|1|2|3|4|5|
 |Web page|0|1|2|3|4|5|
 
+_20 points possible_
+
 ### Assignment 3
 Requires students to merge numeric data with location data to produce a map, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
-|Criteria|Did not submit|Sub par effort or late|Good demonstration|Strong command|
+|Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|
 |:--|:--:|:--:|:--:|:--:|
 |Accuracy|0|1|2|3|	
 |Complexity|0|1|2|3|
 |Design|0|1|2|3|
 |Story|0|1|2|3|
 |Package|0|1|2|3|
+
+_15 points possible_
