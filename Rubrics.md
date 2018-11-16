@@ -20,10 +20,11 @@ Requires students to crunch numbers and represent their analysis in a chart, plu
 
 |Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|Great example|
 |:--|:--:|:--:|:--:|:--:|:--:|
-|Data acquisition|0|1|2|3|4|5|
-|Independent analysis|0|1|2|3|4|5|
-|Story idea|0|1|2|3|4|5|
-|Web page|0|1|2|3|4|5|
+|Data acquisition|0|1|2|3|4|
+|Independent analysis|0|1|2|3|4|
+|Chart design|0|1|2|3|4|
+|Story idea|0|1|2|3|4|
+|Web page|0|1|2|3|4|
 
 _20 points possible_
 
