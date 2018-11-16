@@ -3,7 +3,7 @@ To ensure that assessment is objective and transparent, all student work is eval
 ### Assignment 1
 Requires students to produce an infographic as a web page that includes style rules, icon images, and properly organized code. Assessment measures how well the students handled the following:
 
-|Criteria|Did not submit|Sub par effort|Good demonstration|
+|Criteria|Did not submit|Sub par effort or late|Good demonstration|
 |:--|:--:|:--:|:--:|
 |Folder structure|0|1|2|
 |Path references|0|1|2|
