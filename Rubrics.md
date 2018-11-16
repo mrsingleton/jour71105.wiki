@@ -14,7 +14,7 @@ Requires students to produce an infographic as a web page that includes style ru
 ### Assignment 2
 Requires students to crunch numbers and represent their analysis in a chart, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
-|Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|Great example|
+|Criteria|Did not submit|Sub par effort or late|Good demonstration|Strong command|Great example|
 |:--|:--:|:--:|:--:|:--:|:--:|
 |Data acquisition|0|1|2|3|4|5|
 |Independent analysis|0|1|2|3|4|5|
@@ -24,7 +24,7 @@ Requires students to crunch numbers and represent their analysis in a chart, plu
 ### Assignment 3
 Requires students to merge numeric data with location data to produce a map, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
-|Criteria|Did not submit|Sub par effort|Good demonstration|Strong command|
+|Criteria|Did not submit|Sub par effort or late|Good demonstration|Strong command|
 |:--|:--:|:--:|:--:|:--:|
 |Accuracy|0|1|2|3|	
 |Complexity|0|1|2|3|
