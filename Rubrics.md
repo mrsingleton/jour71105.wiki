@@ -1,4 +1,4 @@
-To ensure that assessment is objective and transparent, all student work is evaluated by these criteria, specific to each assignment.
+__To ensure that assessment is objective and transparent, all student work is evaluated by these criteria, specific to each assignment.__
 
 NOTE: Assignments delivered late get deducted 2 points.
 
