@@ -22,7 +22,7 @@ Requires students to crunch numbers and represent their analysis in a chart, plu
 |:--|:--:|:--:|:--:|:--:|:--:|
 |Data acquisition|0|1|2|3|4|5|
 |Independent analysis|0|1|2|3|4|5|
-|Story angle|0|1|2|3|4|5|
+|Story idea|0|1|2|3|4|5|
 |Web page|0|1|2|3|4|5|
 
 _20 points possible_
