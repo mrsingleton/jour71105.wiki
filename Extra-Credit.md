@@ -18,10 +18,9 @@ __Worth 1%__
 |Eunice|Mon Nov 5||
 |Natalia|Mon Nov 5||
 |Henna|Mon Nov 12||
-|James|Mon Nov 19||
 |Jeff|Mon Nov 19||
 |Noah|Mon Dec 3||
-|Virginia|Mon Dec 17||
+|Virginia|Mon Dec 10||
 
 ---
 
