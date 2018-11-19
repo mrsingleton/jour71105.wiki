@@ -24,7 +24,7 @@ Requires students to crunch numbers and represent their analysis in a chart, plu
 |Independent analysis|0|1|2|3|4|
 |Chart design|0|1|2|3|4|
 |Reporting|0|1|2|3|4|
-|Web page|0|1|2|3|4|
+|Web design|0|1|2|3|4|
 
 _20 points possible_
 
