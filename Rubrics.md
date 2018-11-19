@@ -31,12 +31,12 @@ _20 points possible_
 ### Assignment 3
 Requires students to merge numeric data with location data to produce a map, plus report a brief story and produce a web page. Assessment measures how well students handled the following:
 
-|Criteria|Did not submit|Limited understanding|Good demonstration|Strong command|
-|:--|:--:|:--:|:--:|:--:|
-|Accuracy|0|1|2|3|	
-|Complexity|0|1|2|3|
-|Design|0|1|2|3|
-|Story|0|1|2|3|
-|Package|0|1|2|3|
+|Criteria|Did not submit|Limited understanding|Good demonstration|Strong command|Great example|
+|:--|:--:|:--:|:--:|:--:|:--:|
+|Accuracy|0|1|2|3|4|	
+|Complexity|0|1|2|3|4|
+|Design|0|1|2|3|4|
+|Story|0|1|2|3|4|
+|Package|0|1|2|3|4|
 
-_15 points possible_
+_20 points possible_
