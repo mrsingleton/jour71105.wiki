@@ -18,4 +18,8 @@
 
 [The Percentage Calculator](https://percentagecalculator.net/)
 
+[Mr. Data Converter](https://shancarter.github.io/mr-data-converter/)
+
 [Datawrapper](https://www.datawrapper.de/)
+
+[Mapbox](https://www.mapbox.com/)
