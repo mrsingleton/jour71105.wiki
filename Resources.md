@@ -1,9 +1,3 @@
-[The Noun Project](https://thenounproject.com/)
-
-[Sublime Text](https://www.sublimetext.com)
-
-[CodePen](https://codepen.io/)
-
 [w3schools](https://www.w3schools.com/html/)
 
 [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
@@ -11,6 +5,16 @@
 [Learn CSS Layout](http://learnlayout.com/)
 
 [Web design in 4 minutes](https://jgthms.com/web-design-in-4-minutes/)
+
+[The Noun Project](https://thenounproject.com/)
+
+[Google Fonts](https://fonts.google.com/)
+
+[Sublime Text](https://www.sublimetext.com)
+
+[CodePen](https://codepen.io/)
+
+[Gist](https://gist.github.com/)
 
 [Github Preview Tool](https://htmlpreview.github.io/)
 
