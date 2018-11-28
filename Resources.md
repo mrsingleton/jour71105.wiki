@@ -29,3 +29,5 @@
 [Datawrapper](https://www.datawrapper.de/)
 
 [Mapbox](https://www.mapbox.com/)
+
+[Batch Geocoding Tool](http://www.mapdevelopers.com/batch_geocode_tool.php)
