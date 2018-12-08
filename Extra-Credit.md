@@ -15,12 +15,12 @@ __Worth 1%__
 |Brenda|Mon Oct 15|[Native Land](https://native-land.ca/)|
 |Diana|Mon Oct 22|[American Panorama](http://dsl.richmond.edu/panorama/)|
 |Emily|Mon Oct 29|[Can you win in a system set up to protect officers?](http://fw.to/wkM6wKE)|
-|Eunice|Mon Nov 5|[The Uber Game](https://ig.ft.com/uber-game/)|
-|Natalia|Mon Nov 5||
-|Henna|Mon Nov 12||
-|Jeff|Mon Nov 19||
-|Noah|Mon Dec 3||
-|Virginia|Mon Dec 10||
+|Eunice|Mon Nov 5|A. [The Uber Game](https://ig.ft.com/uber-game/) B. [Olympic Bodies: Can You Guess Their Sport?](https://www.nytimes.com/interactive/2016/08/09/sports/olympics/olympic-bodies-can-you-guess-their-sport.html)|
+|Natalia|Mon Nov 5|[It's Her Turn: The R29 Candidate Tracker](https://www.refinery29.com/en-us/2018/09/210086/women-candidates-congress-house-senate-governor-midterm-elections-2018)|
+|Henna|Mon Nov 12|A. [Can You Spot the Deceptive Facebook Post?](https://www.nytimes.com/interactive/2018/09/04/technology/facebook-influence-campaigns-quiz.html) B. [Quiz: Can You Tell What Makes a Good Tweet?](https://www.nytimes.com/interactive/2014/07/01/upshot/twitter-quiz.html)|
+|Jeff|Mon Nov 19|[Guns and America: Take the Quiz](https://www.nytimes.com/interactive/2018/06/13/us/14xp-gun-facts-quiz.html)|
+|Noah|Mon Dec 3|[How the world is heeding the call to 'build that wall'](https://www.washingtonpost.com/graphics/world/border-barriers/global-illegal-immigration-prevention/)|
+|Virginia|Mon Dec 10|[Bombs in Your Backyard](https://projects.propublica.org/bombs/#b=40.426917669350914,-75.01946842578127,41.237376104964696,-73.12432682421877&c=shrink)|
 
 ---
 
