@@ -1,3 +1,19 @@
+## Weights
+Coursework and assignments are weighed as follows:
+
+|Item|Points|
+|:--|:--:|
+|Assignment 1|10|
+|Assignment 2|20|
+|Assignment 3|20|
+|Final|20|
+|Presentation|5|
+|Attendance|15|
+|Participation|10|
+
+---
+
+## Scales
 This course's grading scale follows the same scale established by our parent institution, CUNY Graduate Center, as outlined in the GC Student Handbook.
 [View PDF](https://www.gc.cuny.edu/CUNY_GC/media/CUNY-Graduate-Center/PDF/Publications/Student_Handbook_web.pdf), *see pg. 53*
 
