@@ -12,10 +12,10 @@ __Worth 1%__
 |Ahaqir|Mon Sep 17|[What #eclipse2017 looked like across the country](https://www.washingtonpost.com/graphics/2017/national/health-science/eclipse-2017-instagram/)|
 |Barbara|Mon Sep 24|[How Well Do You Know the World?](https://www.nytimes.com/interactive/2018/07/24/travel/places-to-go-quiz.html)|
 |Benjamin|Mon Oct 1|[Roads Kill](http://roadskillmap.com/)|
-|Brenda|Mon Oct 15||
-|Diana|Mon Oct 22||
-|Emily|Mon Oct 29||
-|Eunice|Mon Nov 5||
+|Brenda|Mon Oct 15|[Native Land](https://native-land.ca/)|
+|Diana|Mon Oct 22|[American Panorama](http://dsl.richmond.edu/panorama/)|
+|Emily|Mon Oct 29|[Can you win in a system set up to protect officers?](http://fw.to/wkM6wKE)|
+|Eunice|Mon Nov 5|[The Uber Game](https://ig.ft.com/uber-game/)|
 |Natalia|Mon Nov 5||
 |Henna|Mon Nov 12||
 |Jeff|Mon Nov 19||
