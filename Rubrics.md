@@ -40,3 +40,16 @@ Requires students to merge numeric data with location data to produce a map, plu
 |Package|0|1|2|3|4|
 
 _20 points possible_
+
+### Final
+Requires students to combine work from previous projects into cohesive package and presentation. Assessment measures how well students handled the following:
+
+|Criteria|Did not submit|Limited understanding|Good demonstration|Strong command|Great example|
+|:--|:--:|:--:|:--:|:--:|:--:|
+|Story Angle|0|1|2|3|4|	
+|Background Research|0|1|2|3|4|
+|Subject Sourcing|0|1|2|3|4|
+|Reporting|0|1|2|3|4|
+|Full Package|0|1|2|3|4|
+
+_20 points possible_
